@@ -6,6 +6,8 @@
 
 ## Live demo
 
+**Access note:** The hosted Streamlit URL currently redirects unauthenticated visitors to Streamlit sign-in. Use the local setup instructions below if you do not have access.
+
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
 
 **[Launch the PCA + ANN face-recognition app →](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)**
