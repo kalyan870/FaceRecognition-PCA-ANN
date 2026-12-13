@@ -63,6 +63,12 @@ The root-level demo artifacts (`model.pkl`, `pca.pkl`, and `labels.pkl`) are loa
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the repository's architecture notes and the [`screenshots/`](screenshots/) directory for saved UI, prediction, and evaluation images. Open the [live Streamlit demo](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/). The app may take a moment to wake if the hosting service has been idle.
 
+### Example prediction output
+
+This checked-in image shows one sample prediction from the project. It is an example result, not a measure of general accuracy.
+
+![PCA and ANN sample prediction](outputs/predictions/sample_prediction.png)
+
 The checked-in classification report is one historical evaluation run, not a guarantee of accuracy on new people or camera conditions. The interface no longer presents a hard-coded accuracy score. Face recognition is biometric processing: use consented data, protect the dataset and model files, and do not treat this classroom prototype as an access-control system.
 
 ## Project structure
