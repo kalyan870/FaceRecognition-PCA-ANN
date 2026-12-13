@@ -1,5 +1,7 @@
 # PCA + ANN Face Recognition
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FFaceRecognition-PCA-ANN-181717?style=flat-square&logo=github)](https://github.com/kalyan870/FaceRecognition-PCA-ANN) [![Primary language](https://img.shields.io/badge/Primary%20language-Python-2563eb?style=flat-square)](https://github.com/kalyan870/FaceRecognition-PCA-ANN) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
+
 <p align="center"><strong>A computer-vision learning project that represents face images with PCA eigenfaces and classifies the resulting features with an artificial neural network.</strong></p>
 
 <p align="center">Python · OpenCV · NumPy · scikit-learn · Streamlit</p>
