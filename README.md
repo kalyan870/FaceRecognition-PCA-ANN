@@ -6,6 +6,8 @@
 
 <p align="center">Python · OpenCV · NumPy · scikit-learn · Streamlit</p>
 
+> **Hosted demo status (checked 24 Dec 2026):** The Streamlit app is asleep due to inactivity. Its hosted page offers a wake-up action; current availability is not guaranteed.
+
 ## Live demo
 
 **Access note:** The hosted Streamlit URL currently redirects unauthenticated visitors to Streamlit sign-in. Use the local setup instructions below if you do not have access.
