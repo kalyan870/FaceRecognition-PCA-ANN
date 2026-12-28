@@ -1,9 +1,10 @@
 # PCA + ANN Face Recognition
 
 <!-- live-demo:start -->
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-Open_App-087F6D?style=for-the-badge)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
 
-🌐 **Live App:** [https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
+[![STREAMLIT_SIGN_IN](https://img.shields.io/badge/STREAMLIT_SIGN_IN-OPEN-087F6D?style=flat-square)](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
+
+**Hosted app requires Streamlit sign-in** — [Open link →](https://appapppy-82gfkkrhjfskrpay5mtyqz.streamlit.app/)
 
 <!-- live-demo:end -->
 
